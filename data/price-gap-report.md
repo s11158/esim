@@ -1,4 +1,4 @@
-# Price gap report - 2026-12-02
+# Price gap report - 2026-12-03
 
 Проверено тарифов: 30 из 63 витринных (по странам с эталонными данными).
 С разрывом больше 1.5x: 26, из них критичных (больше 3x): 19.
@@ -22,7 +22,7 @@
 | Египет | Saily 10GB/30d | $33.99 | $7.61 | eSIM.dog (eSIM.dog) | 10GB/30d | 4.5x KRIT |
 | Таиланд | Saily 20GB/30d | $19.99 | $4.78 | eSIM.dog (eSIM.dog) | 10GB/30d | 4.2x KRIT |
 | Индонезия | Saily 10GB/30d | $21.99 | $5.44 | eSIM.dog (eSIM.dog) | 10GB/30d | 4.0x KRIT |
-| Турция | eSIMCard 25GB/30d | $46.65 | $12.44 | BNESIM (eSIMDB) | 20GB/30d | 3.8x KRIT |
+| Турция | eSIMCard 25GB/30d | $46.65 | $12.37 | BNESIM (eSIMDB) | 20GB/30d | 3.8x KRIT |
 | Мексика | Saily 20GB/30d | $37.99 | $11.01 | eSIM.dog (eSIM.dog) | 10GB/30d | 3.5x KRIT |
 | Грузия | Airalo 5GB/30d | $17.00 | $5.46 | eSIM.dog (eSIM.dog) | 10GB/30d | 3.1x KRIT |
 | Франция | Airalo 5GB/15d | $10.00 | $3.42 | eSIM.dog (eSIM.dog) | 10GB/30d | 2.9x |
