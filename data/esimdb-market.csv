@@ -1,5 +1,5 @@
 country,provider,plan,gb,days,price_usd,price_per_gb,promo_code,5g
-egypt,"BNESIM","Surf 20 GB in Egypt for 30 days",20,30,13.03,0.651,,no
+egypt,"BNESIM","Surf 20 GB in Egypt for 30 days",20,30,13.02,0.651,,no
 egypt,"4S eSIM","Egypt 20GB - 15 Days",20,15,15.04,0.752,,no
 egypt,"GlobaleSIM","Egypt",10,30,9,0.9,,no
 egypt,"GoMoWorld","Egypt",8,30,12.99,1.624,,no
@@ -13,9 +13,9 @@ georgia,"GoMoWorld","Georgia",19,30,12.99,0.684,,no
 georgia,"4S eSIM","Georgia 10GB - 7 Days",10,7,7.25,0.725,,no
 georgia,"SimOptions","Georgia 10GB",10,7,9.5,0.95,,no
 georgia,"GlobaleSIM","Georgia",10,30,11,1.1,,no
-georgia,"BNESIM","Surf 10 GB in Georgia for 30 days",10,30,13.03,1.303,,yes
+georgia,"BNESIM","Surf 10 GB in Georgia for 30 days",10,30,13.02,1.302,,yes
 germany,"GoMoWorld","Germany",50,30,24.99,0.5,,no
-germany,"BNESIM","Surf 20 GB in Europe for 30 days",20,30,16.29,0.815,,yes
+germany,"BNESIM","Surf 20 GB in Europe for 30 days",20,30,16.28,0.814,,yes
 germany,"GlobaleSIM","Germany",10,30,9,0.9,,no
 germany,"Sim Local","Orange Holiday Zen eSIM 20 GB for 31 Days",20,31,21.75,1.087,,no
 germany,"Orange Travel","Germany 20GB",20,14,21.99,1.099,,no
@@ -36,7 +36,7 @@ malaysia,"eSIMX","Malaysia 20GB 7Days",20,7,10.8,0.54,,yes
 malaysia,"Ubigi","",10,7,11,1.1,,yes
 malaysia,"Jetpac","Malaysia 10GB",10,7,14,1.4,ESIMDB15,no
 malaysia,"MicroEsim","Malaysia eSIM - Umobile 5G - 10 Days / Daily 3GB",3,10,9.47,3.157,ESIMDB,yes
-mexico,"BNESIM","Surf 20 GB in North America for 30 days",20,30,26.07,1.304,,yes
+mexico,"BNESIM","Surf 20 GB in North America for 30 days",20,30,26.06,1.303,,yes
 mexico,"Nomad","Local Mexico - 30 Days - 10 GB",10,30,15.5,1.55,ESIMDB3,yes
 mexico,"Breeze","Mexico",10,30,16.99,1.699,,no
 mexico,"Sim Local","Mexico eSIM Unlimited Data for 7 Days",5,7,24,4.8,,yes
@@ -54,7 +54,7 @@ thailand,"EtravelSIM","Travel eSIM for Bangkok 50 GB - 10 Days",50,10,8.49,0.17,
 thailand,"Esimtrav","7 Days - Unlimited data | 4G/5G DTAC (Best Coverage)",50,7,8.99,0.18,,yes
 thailand,"Nomad","Local Thailand - 10 Days - 50 GB",50,10,12,0.24,,yes
 thailand,"Airalo","Maew - 1 GB",1,3,4,4,ESIMDB15,yes
-turkey,"BNESIM","Surf 20 GB in Turkey for 30 days",20,30,12.38,0.619,,yes
+turkey,"BNESIM","Surf 20 GB in Turkey for 30 days",20,30,12.37,0.618,,yes
 turkey,"Roamix","Turkey 20GB 30Days",20,30,13.3,0.665,,yes
 turkey,"GlobaleSIM","Turkey",15,30,13,0.867,,no
 uae,"BNESIM","Surf 20 GB in United Arab Emirates for 30 days",20,30,18.46,0.923,,yes
