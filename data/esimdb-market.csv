@@ -39,8 +39,8 @@ malaysia,"MicroEsim","Malaysia eSIM - Umobile 5G - 10 Days / Daily 3GB",3,10,9.4
 mexico,"BNESIM","Surf 20 GB in North America for 30 days",20,30,25.61,1.28,,yes
 mexico,"Nomad","Local Mexico - 30 Days - 10 GB",10,30,13,1.3,ESIMDB3,yes
 mexico,"Breeze","Mexico",10,30,16.99,1.699,,no
-mexico,"Sim Local","Mexico eSIM Unlimited Data for 7 Days",5,7,24,4.8,,yes
-mexico,"Airalo","Chido - Unlimited",3,7,23,7.667,ESIMDB15,yes
+mexico,"EtravelSIM","Mexico eSIM Unlimited - 7 Days",4,7,19,4.75,,no
+mexico,"Airalo","Chido - Unlimited",3,7,23,7.667,EOY50DB,yes
 singapore,"eSIMX","Singapore 20GB 7Days",20,7,11.8,0.59,,yes
 singapore,"BNESIM","Surf 10 GB in Singapore for 30 days",10,30,6.39,0.639,,yes
 singapore,"Ubigi","",10,7,11,1.1,,yes
@@ -53,7 +53,7 @@ spain,"Ubigi","",10,30,12,1.2,,yes
 thailand,"EtravelSIM","Travel eSIM for Bangkok 50 GB - 10 Days",50,10,8.49,0.17,,no
 thailand,"Esimtrav","Unlimited Data | 7 Days | 4G/5G DTAC (Best Coverage)",50,7,8.99,0.18,,yes
 thailand,"Nomad","Local Thailand - 10 Days - 50 GB",50,10,12,0.24,,yes
-thailand,"Airalo","Maew - 1 GB",1,3,4,4,ESIMDB15,yes
+thailand,"Airalo","Maew - 1 GB",1,3,4,4,EOY50DB,yes
 turkey,"BNESIM","Surf 20 GB in Turkey for 30 days",20,30,12.16,0.608,,yes
 turkey,"Roamix","Turkey 20GB 30Days",20,30,13,0.65,,yes
 turkey,"GlobaleSIM","Turkey",15,30,13,0.867,,no
